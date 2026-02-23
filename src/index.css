@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 40% 98%;
+    /* slat-50 equivalent */
+    --foreground: 222 47% 11%;
+    /* slate-900 equivalent */
+
+    --card: 0 0% 100%;
+    /* white */
+    --card-foreground: 222 47% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    --primary: 221 83% 53%;
+    /* blue-600 */
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 214.3 31.8% 91.4%;
+    /* slate-200 */
+    --secondary-foreground: 222 47% 11%;
+
+    --muted: 210 40% 96.1%;
+    /* slate-100 */
+    --muted-foreground: 215.4 16.3% 46.9%;
+    /* slate-500 */
+
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222 47% 11%;
+
+    --success: 160 84% 39%;
+    --success-foreground: 210 40% 98%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 210 40% 98%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 214.3 31.8% 85%;
+    /* slate-300 approx */
+    --input: 214.3 31.8% 91.4%;
+    --ring: 221 83% 53%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 222 47% 6%;
+    /* deeper navy */
+    --foreground: 210 40% 98%;
+    /* slate-50 */
+
+    --card: 222 47% 9%;
+    /* deep navy */
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222 47% 9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 221 83% 53%;
+    /* blue-600 */
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 222 47% 15%;
+    /* slate-800 equivalent */
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 222 47% 15%;
+    /* slate-800 equivalent */
+    --muted-foreground: 215 20.2% 65.1%;
+    /* slate-400 */
+
+    --accent: 222 47% 15%;
+    --accent-foreground: 210 40% 98%;
+
+    --success: 160 84% 39%;
+    --success-foreground: 210 40% 98%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 222 47% 15%;
+    /* slate-800 equivalent */
+    --input: 222 47% 15%;
+    --ring: 221 83% 53%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-family: 'Inter', sans-serif;
+  }
+}
